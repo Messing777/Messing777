@@ -1,0 +1,30 @@
+from random import randint
+
+target = randint(1, 20)
+attempts = 0
+print("Guess a number from 1 to 20. Type q to quit.")
+
+while True:
+    entry = input("Guess: ").strip().lower()
+    if entry == "q":
+        print("The number was", target)
+        break
+
+    try:
+        guess = int(entry)
+    except ValueError:
+        print("Enter a whole number.")
+        continue
+
+    if not 1 <= guess <= 20:
+        print("Stay between 1 and 20.")
+        continue
+
+    attempts += 1
+    if guess < target:
+        print("Too low.")
+    elif guess > target:
+        print("Too high.")
+    else:
+        print("Correct! Attempts:", attempts)
+        break
