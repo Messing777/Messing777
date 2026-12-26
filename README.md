@@ -1,32 +1,23 @@
-# Learning Python through small projects
+# Hey, I'm Messing777
 
-I'm a computer science student interested in games and tools that make studying easier.
+I'm a first-year computer science student learning Python. I like games, and with exams coming up, a couple of my projects are about studying too.
 
-## How many study sessions fit before class?
+## What I'm working on
 
-[Study sessions](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/study_sessions.py) splits a whole number of study minutes into 25-minute blocks. Leave out break time when entering your budget.
+- [Guess the number](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/guess.py) picks a number from 1 to 20. Five guesses are enough if you keep picking the middle of the range.
+- [Study session calculator](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/study_sessions.py) tells me how many 25-minute sessions I can fit in before class. If I've got 65 minutes, that's two sessions and 15 minutes to spare.
+- [CS flashcards](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/quiz.py) is a four-question quiz. One question asks what `65 % 25` gives you. That's how the study calculator finds those 15 spare minutes.
 
-Run `python study_sessions.py` with Python 3. Try **65** minutes. You get **2 full sessions** and **15 minutes left**. The `//` operator counts complete blocks and `%` gives the remainder.
+Next, I'd like to let you choose the session length and save quiz scores so you can see how you did last time.
 
-Try 24 minutes, then 25. What changes when you cross the first full block?
+## Running the scripts
 
-## Two games to try in the terminal
+Download the file you want and run its command from the same folder. All you need is Python 3.
 
-Download the Python files and run these commands from the folder where you saved them. Both games use only Python 3's standard library.
+```sh
+python guess.py
+python study_sessions.py
+python quiz.py
+```
 
-| Game | Command | Try this |
-| --- | --- | --- |
-| [Guess the number](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/guess.py) | `python guess.py` | Start with 10. Use each hint to cut the remaining range in half. Can you win in five guesses? |
-| [CS flashcards](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/quiz.py) | `python quiz.py` | Add a fifth question to `cards`. Check that the maximum score changes automatically. |
-
-## Learning path
-
-| Step | Project | New skill |
-| --- | --- | --- |
-| 1 | Study sessions | Read input, calculate and handle negative numbers |
-| 2 | Custom session lengths | Write a function and retry invalid input with a loop |
-| 3 | Number guessing game | Generate a random target and track guesses |
-| 4 | Flashcard quiz | Store questions in a list and test the scoring function |
-| 5 | Revision tracker | Save quiz scores to a CSV file and read them back |
-
-Course reference: [Harvard CS50P](https://cs50.harvard.edu/python/weeks/)
+[CS50's Python lessons](https://cs50.harvard.edu/python/weeks/) cover the basics behind these scripts.
