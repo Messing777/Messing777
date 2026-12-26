@@ -5,10 +5,10 @@ I'm a first-year computer science student learning Python. I like games, and wit
 ## What I'm working on
 
 - [Guess the number](https://github.com/Messing777/Messing777/blob/main/guess.py) picks a number from 1 to 20. Five guesses are enough if you keep picking the middle of the range.
-- [Study session calculator](https://github.com/Messing777/Messing777/blob/main/study_sessions.py) tells me how many 25-minute sessions I can fit in before class. If I've got 65 minutes, that's two sessions and 15 minutes to spare.
+- [Study session calculator](https://github.com/Messing777/Messing777/blob/main/study_sessions.py) tells me how many study sessions I can fit in before class. If I've got 65 minutes, that's two 25-minute sessions and 15 minutes to spare.
 - [CS flashcards](https://github.com/Messing777/Messing777/blob/main/quiz.py) is a four-question quiz. One question asks what `65 % 25` gives you. That's how the study calculator finds those 15 spare minutes.
 
-Next, I'd like to let you choose the session length and save quiz scores so you can see how you did last time.
+Press Enter for a 25-minute session or type your own length. The quiz asks before saving a score. If you choose yes, it adds the date, number of correct answers and total number of questions to `messing777-quiz-scores.csv` in your home folder. Your answers stay out of the file.
 
 ## Running the scripts
 
