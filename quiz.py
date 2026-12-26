@@ -1,3 +1,6 @@
+from datetime import date
+from pathlib import Path
+
 # Add your own (question, answer) pairs to this list.
 cards = [
     ("How many bits are in a byte?", "8"),
@@ -13,6 +16,11 @@ def score_answer(response, answer):
     return 0
 
 
+def save_score(score, total, path):
+    with path.open("a", encoding="utf-8") as history:
+        history.write(f"{date.today()},{score},{total}\n")
+
+
 def run_quiz():
     score = 0
     for question, answer in cards:
@@ -23,6 +31,13 @@ def run_quiz():
         else:
             print("Answer:", answer)
     print(f"Score: {score}/{len(cards)}")
+    if input("Save this score? [y/N] ").strip().lower() in ("y", "yes"):
+        try:
+            path = Path.home() / "messing777-quiz-scores.csv"
+            save_score(score, len(cards), path)
+            print(f"Saved to {path}")
+        except (OSError, RuntimeError):
+            print("Couldn't save the score. Check your home folder permissions.")
 
 
 if __name__ == "__main__":
