@@ -20,7 +20,11 @@ def split_time(minutes, length=25):
 
 def ask_minutes(prompt, minimum, default=None):
     while True:
-        text = input(prompt).strip()
+        try:
+            text = input(prompt).strip()
+        except EOFError:
+            print()
+            return default
         if not text and default is not None:
             return default
         try:
@@ -34,6 +38,8 @@ def ask_minutes(prompt, minimum, default=None):
 
 if __name__ == "__main__":
     minutes = ask_minutes("Study minutes available: ", 0)
+    if minutes is None:
+        raise SystemExit
     length = ask_minutes("Minutes per session [25]: ", 1, default=25)
     sessions, leftover = split_time(minutes, length)
     print("Full sessions:", sessions)
