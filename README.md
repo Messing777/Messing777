@@ -10,6 +10,15 @@ Run `python study_sessions.py` with Python 3. Try **65** minutes. You get **2 fu
 
 Try 24 minutes, then 25. What changes when you cross the first full block?
 
+## Two games to try in the terminal
+
+Download the Python files and run these commands from the folder where you saved them. Both games use only Python 3's standard library.
+
+| Game | Command | Try this |
+| --- | --- | --- |
+| [Guess the number](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/guess.py) | `python guess.py` | Start with 10. Use each hint to cut the remaining range in half. Can you win in five guesses? |
+| [CS flashcards](https://github.com/sdasdwasd1234/sdasdwasd1234/blob/main/quiz.py) | `python quiz.py` | Add a fifth question to `cards`. Check that the maximum score changes automatically. |
+
 ## Learning path
 
 | Step | Project | New skill |
