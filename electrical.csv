@@ -1,0 +1,7 @@
+question,answer
+What is the unit of resistance (write the singular name)?,ohm
+"Which letter is used for current in V = IR?",I
+"A 10 ohm resistor carries 2 A. What is its voltage in volts?",20
+"Two 5 ohm resistors are in series. What is their total resistance in ohms?",10
+"Two identical 10 ohm resistors are in parallel. What is their equivalent resistance in ohms?",5
+"What quantity is the same across all components connected in parallel?",voltage
