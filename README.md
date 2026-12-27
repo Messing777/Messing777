@@ -21,9 +21,19 @@ python quiz.py
 python quiz_history.py
 ```
 
+## Make your own flashcards
+
+The electrical deck is a small example of a quiz for revision. Download `electrical.csv` and `quiz.py` into the same folder and run:
+
+```sh
+python quiz.py --deck electrical.csv
+```
+
+You can make another deck in a spreadsheet or text editor. Save it as UTF-8 CSV with a `question,answer` header. Quote a field if it contains a comma. Answers are compared without worrying about capitalization or spaces at the ends. The optional score history combines all saved decks.
+
 ## Tests
 
-Download the repository and run `python -m unittest -v` from its folder. The tests check input handling, quiz scoring and score file recovery. They use temporary files, so they won't touch your own quiz results.
+Download the repository and run `python -m unittest -v` from its folder. The tests check input handling, quiz scoring, custom decks and score file recovery. They use temporary files, so they won't touch your own quiz results.
 
 If you find a bug, include what you entered, what you expected and what actually happened. I'm using AI assistance with the code and tests as I learn.
 
